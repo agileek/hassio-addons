@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+- Update signal-cli to 0.14.11 (libsignal-client 0.108.8)
+
 ## 13.8.0
 - Update gunicorn and websockets python dependencies
 
