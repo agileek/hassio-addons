@@ -1,9 +1,16 @@
 {
-  "arch": ["aarch64", "amd64"],
+  "arch": [
+    "aarch64",
+    "amd64"
+  ],
   "boot": "auto",
   "description": "Addon for wrapping signal inside docker",
-  "devices": ["/dev/urandom"],
-  "map": ["config:rw"],
+  "devices": [
+    "/dev/urandom"
+  ],
+  "map": [
+    "config:rw"
+  ],
   "name": "Signal",
   "homeassistant_api": true,
   "hassio_api": true,
@@ -18,11 +25,13 @@
     "phone_number": "str",
     "signal_config_path": "str",
     "log_level": "str",
-    "allowed_senders": ["match(^\\+[1-9][0-9]{6,14}$)"]
+    "allowed_senders": [
+      "match(^\\+[1-9][0-9]{6,14}$)"
+    ]
   },
   "slug": "signal",
   "startup": "services",
-  "version": "13.8.0",
+  "version": "13.9.0",
   "init": false,
   "image": "agileek/hassio-{arch}-signal"
 }
