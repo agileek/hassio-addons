@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 13.9.0
 - Update signal-cli to 0.14.11 (libsignal-client 0.108.8)
 
 ## 13.8.0
